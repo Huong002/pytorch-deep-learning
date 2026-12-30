@@ -1,0 +1,440 @@
+{
+  "version": "1.0.0",
+  "language_pair": "en->vi-VN",
+  "tone_style": "kieu_moi",
+  "unicode_normalization": "NFC",
+  "callouts": {
+    "Note:": "Lưu ý:",
+    "Resource:": "Tài nguyên:",
+    "Resources:": "Tài nguyên:",
+    "Question:": "Câu hỏi:",
+    "Answer:": "Trả lời:",
+    "Exercise:": "Bài tập:",
+    "Extra-curriculum:": "Đọc thêm:"
+  },
+  "terms": [
+    {
+      "en": "tensor",
+      "vi_preferred": "tensor",
+      "tier": 1,
+      "category": "pytorch-api",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["căng lực", "bộ căng"],
+      "notes": "Giữ nguyên 'tensor' trong văn xuôi ML/PyTorch."
+    },
+    {
+      "en": "batch",
+      "vi_preferred": "batch",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": false,
+      "forbidden_calques": [],
+      "notes": "Dùng 'batch' / 'batch size' thống nhất."
+    },
+    {
+      "en": "epoch",
+      "vi_preferred": "epoch",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["kỷ nguyên"],
+      "notes": "Giữ nguyên 'epoch'."
+    },
+    {
+      "en": "learning rate",
+      "vi_preferred": "learning rate",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["tỉ lệ học tập"],
+      "notes": "Có thể chú thích 'tốc độ học (learning rate)' ở lần đầu rồi giữ 'learning rate'."
+    },
+    {
+      "en": "loss function",
+      "vi_preferred": "hàm mất mát",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["hàm thua lỗ", "chức năng mất mát"],
+      "notes": "Chú thích 'hàm mất mát (loss function)' ở lần xuất hiện chính đầu tiên."
+    },
+    {
+      "en": "optimizer",
+      "vi_preferred": "optimizer",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["người tối ưu hoá"],
+      "notes": "Có thể chú thích 'bộ tối ưu (optimizer)' lần đầu."
+    },
+    {
+      "en": "gradient",
+      "vi_preferred": "gradient",
+      "tier": 1,
+      "category": "dl-core",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["độ dốc màu"],
+      "notes": "Giữ nguyên 'gradient' và 'gradient descent'."
+    },
+    {
+      "en": "backpropagation",
+      "vi_preferred": "lan truyền ngược",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["tuyên truyền ngược"],
+      "notes": "Chú thích 'lan truyền ngược (backpropagation)' ở lần đầu."
+    },
+    {
+      "en": "forward pass",
+      "vi_preferred": "lan truyền xuôi",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["đường chuyền tiến"],
+      "notes": "Hoặc giữ 'forward pass' trong ngữ cảnh code method forward()."
+    },
+    {
+      "en": "overfitting",
+      "vi_preferred": "overfitting",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["quá vừa vặn"],
+      "notes": "Chú thích 'quá khớp (overfitting)' lần đầu rồi ưu tiên 'overfitting'."
+    },
+    {
+      "en": "underfitting",
+      "vi_preferred": "underfitting",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["chưa vừa vặn"],
+      "notes": "Chú thích 'chưa khớp (underfitting)' lần đầu rồi ưu tiên 'underfitting'."
+    },
+    {
+      "en": "neural network",
+      "vi_preferred": "mạng nơ-ron",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["mạng thần kinh"],
+      "notes": "Dùng thống nhất 'mạng nơ-ron' thay cho 'mạng thần kinh'."
+    },
+    {
+      "en": "convolutional neural network",
+      "vi_preferred": "mạng nơ-ron tích chập",
+      "tier": 2,
+      "category": "cv",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["mạng thần kinh tích chập"],
+      "notes": "Lần đầu ghi 'mạng nơ-ron tích chập (convolutional neural network — CNN)'."
+    },
+    {
+      "en": "train a model",
+      "vi_preferred": "huấn luyện mô hình",
+      "tier": 3,
+      "category": "training",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["đào tạo mô hình"],
+      "notes": "Trong ML tiếng Việt dùng 'huấn luyện', không dùng 'đào tạo'."
+    },
+    {
+      "en": "training set",
+      "vi_preferred": "tập huấn luyện",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["tập đào tạo"],
+      "notes": "Chú thích '(training set)' ở lần đầu."
+    },
+    {
+      "en": "test set",
+      "vi_preferred": "tập kiểm thử",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": [],
+      "notes": "Chú thích '(test set)' ở lần đầu."
+    },
+    {
+      "en": "validation set",
+      "vi_preferred": "tập kiểm định",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["tập xác thực"],
+      "notes": "Tránh nhầm 'validation' trong ML với 'authentication'."
+    },
+    {
+      "en": "transfer learning",
+      "vi_preferred": "học chuyển giao",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["chuyển đổi học tập"],
+      "notes": "Chú thích 'học chuyển giao (transfer learning)' ở lần đầu."
+    },
+    {
+      "en": "fine-tuning",
+      "vi_preferred": "fine-tuning",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["điều chỉnh mịn"],
+      "notes": "Có thể chú thích 'tinh chỉnh (fine-tuning)' lần đầu."
+    },
+    {
+      "en": "data augmentation",
+      "vi_preferred": "tăng cường dữ liệu",
+      "tier": 2,
+      "category": "cv",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["mở rộng giả dữ liệu"],
+      "notes": "Chú thích '(data augmentation)' ở lần đầu."
+    },
+    {
+      "en": "binary classification",
+      "vi_preferred": "phân loại nhị phân",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": true,
+      "forbidden_calques": [],
+      "notes": "Chú thích '(binary classification)' lần đầu."
+    },
+    {
+      "en": "multiclass classification",
+      "vi_preferred": "phân loại đa lớp",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": true,
+      "forbidden_calques": [],
+      "notes": "Chú thích '(multiclass classification)' lần đầu."
+    },
+    {
+      "en": "normalization",
+      "vi_preferred": "chuẩn hoá",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["bình thường hoá dữ liệu"],
+      "notes": "Dùng kiểu mới 'chuẩn hoá'."
+    },
+    {
+      "en": "regularization",
+      "vi_preferred": "chính quy hoá",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": [],
+      "notes": "Dùng kiểu mới 'chính quy hoá'."
+    },
+    {
+      "en": "hyperparameter",
+      "vi_preferred": "hyperparameter",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": ["siêu tham số lượng"],
+      "notes": "Có thể chú thích 'siêu tham số (hyperparameter)' lần đầu."
+    },
+    {
+      "en": "parameter",
+      "vi_preferred": "tham số",
+      "tier": 2,
+      "category": "dl-core",
+      "gloss_on_first_use": false,
+      "forbidden_calques": [],
+      "notes": "Tránh nhầm với 'hyperparameter'."
+    },
+    {
+      "en": "logit",
+      "vi_preferred": "logit",
+      "tier": 1,
+      "category": "dl-core",
+      "gloss_on_first_use": false,
+      "forbidden_calques": [],
+      "notes": "Giữ nguyên 'logit' / 'logits'."
+    },
+    {
+      "en": "dropout",
+      "vi_preferred": "dropout",
+      "tier": 1,
+      "category": "dl-core",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["bỏ học"],
+      "notes": "Giữ nguyên 'dropout'."
+    },
+    {
+      "en": "padding",
+      "vi_preferred": "padding",
+      "tier": 1,
+      "category": "cv",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["đệm lót"],
+      "notes": "Giữ nguyên 'padding'."
+    },
+    {
+      "en": "stride",
+      "vi_preferred": "stride",
+      "tier": 1,
+      "category": "cv",
+      "gloss_on_first_use": false,
+      "forbidden_calques": [],
+      "notes": "Giữ nguyên 'stride'."
+    },
+    {
+      "en": "kernel",
+      "vi_preferred": "kernel",
+      "tier": 1,
+      "category": "cv",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["hạt nhân tích chập"],
+      "notes": "Giữ nguyên 'kernel' trong CNN."
+    },
+    {
+      "en": "transformer",
+      "vi_preferred": "transformer",
+      "tier": 1,
+      "category": "dl-core",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["máy biến áp"],
+      "notes": "Giữ nguyên 'transformer' / 'Vision Transformer (ViT)'."
+    },
+    {
+      "en": "patch",
+      "vi_preferred": "patch",
+      "tier": 1,
+      "category": "cv",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["miếng vá ảnh"],
+      "notes": "Giữ nguyên 'patch' trong chương 08 (ViT)."
+    },
+    {
+      "en": "embedding",
+      "vi_preferred": "embedding",
+      "tier": 1,
+      "category": "dl-core",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["sự nhúng vào"],
+      "notes": "Giữ nguyên 'embedding' / 'patch embedding'."
+    },
+    {
+      "en": "accuracy",
+      "vi_preferred": "độ chính xác",
+      "tier": 2,
+      "category": "training",
+      "gloss_on_first_use": true,
+      "forbidden_calques": [],
+      "notes": "Chú thích '(accuracy)' lần đầu để phân biệt với 'precision'."
+    },
+    {
+      "en": "checkpoint",
+      "vi_preferred": "checkpoint",
+      "tier": 1,
+      "category": "training",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["trạm kiểm soát"],
+      "notes": "Giữ nguyên 'checkpoint'."
+    },
+    {
+      "en": "inference",
+      "vi_preferred": "inference",
+      "tier": 1,
+      "category": "deployment",
+      "gloss_on_first_use": true,
+      "forbidden_calques": [],
+      "notes": "Có thể chú thích 'suy luận (inference)' lần đầu."
+    },
+    {
+      "en": "deploy",
+      "vi_preferred": "deploy",
+      "tier": 1,
+      "category": "deployment",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["triển khai đến sản xuất"],
+      "notes": "Dùng 'deploy' / 'deploy lên production'."
+    },
+    {
+      "en": "pipeline",
+      "vi_preferred": "pipeline",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["đường ống dẫn"],
+      "notes": "Giữ nguyên 'pipeline'."
+    },
+    {
+      "en": "script",
+      "vi_preferred": "script",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["kịch bản python"],
+      "notes": "Giữ nguyên 'script' / 'Python script'."
+    },
+    {
+      "en": "notebook",
+      "vi_preferred": "notebook",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["cuốn sổ tay jupyter"],
+      "notes": "Giữ nguyên 'notebook' / 'Jupyter Notebook'."
+    },
+    {
+      "en": "commit",
+      "vi_preferred": "commit",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["cam kết"],
+      "notes": "Tránh calque nghiêm trọng nhất theo vietnamese-tech-writing."
+    },
+    {
+      "en": "merge",
+      "vi_preferred": "merge",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["hợp nhất nhánh"],
+      "notes": "Giữ nguyên 'merge'."
+    },
+    {
+      "en": "bug",
+      "vi_preferred": "bug",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["con bọ"],
+      "notes": "Giữ nguyên 'bug' hoặc dùng 'lỗi' khi nói chung."
+    },
+    {
+      "en": "endpoint",
+      "vi_preferred": "endpoint",
+      "tier": 1,
+      "category": "deployment",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["điểm cuối"],
+      "notes": "Giữ nguyên 'endpoint'."
+    },
+    {
+      "en": "slice",
+      "vi_preferred": "slice",
+      "tier": 1,
+      "category": "swe",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["chỉ lát", "lát cắt"],
+      "notes": "Giữ nguyên 'slice' / 'slicing' khi nói về tensor hoặc Python list."
+    },
+    {
+      "en": "implemented by",
+      "vi_preferred": "được xây dựng bằng",
+      "tier": 3,
+      "category": "pedagogy",
+      "gloss_on_first_use": false,
+      "forbidden_calques": ["thực hiện bởi"],
+      "notes": "Tránh câu bị động calque 'thực hiện bởi'."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mrdbourke/pytorch-deep-learning/specs/001-vi-translation/contracts/manifest-schema.json",
+  "title": "PyTorch Deep Learning VI Translation Manifest",
+  "description": "Schema cho tools/i18n/manifest.json quản lý 63 file canonical và 9 file mirror.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "base_ref",
+    "generated_at",
+    "glossary_path",
+    "files"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "base_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "glossary_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/file_entry"
+      }
+    }
+  },
+  "$defs": {
+    "file_entry": {
+      "type": "object",
+      "required": [
+        "path",
+        "file_type",
+        "role",
+        "mirror_of",
+        "wave",
+        "register",
+        "md_cells",
+        "code_cells",
+        "word_count",
+        "chunk_size",
+        "source_sha256",
+        "code_cells_sha256",
+        "status",
+        "last_validated_at",
+        "validator_summary"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "file_type": {
+          "type": "string",
+          "enum": ["ipynb", "md", "yaml"]
+        },
+        "role": {
+          "type": "string",
+          "enum": ["canonical", "mirror"]
+        },
+        "mirror_of": {
+          "type": ["string", "null"]
+        },
+        "wave": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "register": {
+          "type": "string",
+          "enum": ["eng-readme", "eng-impersonal"]
+        },
+        "md_cells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "code_cells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "word_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "chunk_size": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "code_cells_sha256": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "extracted", "translated", "validated", "synced"]
+        },
+        "last_validated_at": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "validator_summary": {
+          "type": ["object", "null"],
+          "required": ["errors", "warnings", "code_invariance_ok"],
+          "additionalProperties": false,
+          "properties": {
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "code_invariance_ok": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}
